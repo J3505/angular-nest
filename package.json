@@ -2,9 +2,11 @@
   "name": "@angular-nest/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
-  "prisma":{
-    "seed":"npx ts-node ./prisma/seed.ts"
+  "scripts": {
+    "start": "nx serve backend"
+  },
+  "prisma": {
+    "seed": "npx ts-node ./apps/backend/prisma/seed.ts"
   },
   "private": true,
   "devDependencies": {

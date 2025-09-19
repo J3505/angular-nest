@@ -1,9 +1,5 @@
-// import { PrismaClient } from '@prisma/client';
-// import { products } from './products';
-
-// import { PrismaClient } from '@prisma/client';
 import { productos } from './products';
-import { PrismaClient } from '../src/generated/prisma';
+import { PrismaClient } from '@prisma/client'; 
 
 const prisma = new PrismaClient();
 
