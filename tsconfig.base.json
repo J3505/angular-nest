@@ -16,6 +16,7 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@angular-nest/source"]
+    "customConditions": ["@angular-nest/source"],
+    "declaration": false
   }
 }
